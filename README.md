@@ -1,17 +1,18 @@
 # Smart Nearby Places Recommender
 
-A modern web application that helps users discover **nearby places** based on their current location. The app provides relevant nearby locations with an intuitive and responsive interface, making it easy to explore restaurants, cafes, stores, and more.
+A free, modern web app for discovering nearby places using OpenStreetMap. It requires no API key and supports location search, categories, maps, directions, and light/dark themes.
 
 ---
 
 ## 🚀 Features
 
-- Automatically detects your **current location**
-- Displays **nearby places** in different categories
-- **Search functionality** to filter places by name or type
-- **Responsive and interactive UI**
-- **Dark mode support** for night-time browsing
-- Integration with maps for **easy navigation**
+- Automatically detects the user's location
+- Searches for places by city or address
+- Filters restaurants, cafes, fast food, pharmacies, hospitals, groceries, and parks
+- Filters results by name, category, or address
+- Includes distances and OpenStreetMap directions
+- Works responsively on desktop and mobile
+- Uses free public OpenStreetMap services
 
 ---
 
@@ -32,7 +33,10 @@ A modern web application that helps users discover **nearby places** based on th
 - **HTML5 & CSS3** – Layout and styling
 - **React Hooks** – State management
 - **Browser Geolocation API** – Detect user location
-- **Google Maps / Map APIs** – Display maps and nearby places
+- **Leaflet** – Interactive map
+- **OpenStreetMap** – Map tiles
+- **Nominatim** – Location search
+- **Overpass API** – Nearby place data
 
 ---
 
